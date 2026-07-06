@@ -11,6 +11,24 @@
     color: #fff !important;
 }
 
+.pos-r{
+    position: relative;
+}
+
+.simb{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.simb-no1{
+    right: 60px;
+}
+
+
 .owl-carousel.home-slider .slider-item .overlay {
     position: absolute;
     top: 0;
