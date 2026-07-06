@@ -1,0 +1,75 @@
+.ftco-navbar-light.scrolled{
+    background: #152942 !important;
+}
+
+.ftco-navbar-light.scrolled .nav-item.active > a{
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.ftco-navbar-light.scrolled .nav-link{
+    color: #fff !important;
+}
+
+.owl-carousel.home-slider .slider-item .overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #000000;
+    opacity: .5; 
+}
+
+.owl-carousel.home-slider .slider-item .slider-text .text:after{
+    display: none;
+}
+
+.btn.btn-white.btn-outline-white:hover, .btn.btn-white.btn-outline-white:focus, .btn.btn-white.btn-outline-white:active {
+    background: #152942;
+    border-color: #fff;
+    color: #fff; 
+}
+
+.owl-carousel.home-slider .slider-item .slider-text .text{
+    border-left: none;
+}
+
+.owl-dots{
+    display: none;
+}
+
+.media {
+  display: flex !important;
+  text-align: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.ftco-services .services .icon{
+    background: #152942;
+}
+
+.owl-carousel.home-slider .slider-item .slider-text h1{
+    text-align: center;
+}
+
+.owl-carousel.home-slider .slider-item .slider-text p{
+    text-align: center;
+    padding: 0 4rem;
+}
+
+.ftco-services{
+    padding-bottom: 2em;
+}
+
+.btn-outline-dark:not(:disabled):not(.disabled):active, .btn-outline-dark:not(:disabled):not(.disabled).active,
+  .show > .btn-outline-dark.dropdown-toggle {
+    color: #fff;
+    background-color: #152942;
+    border-color: #fff; 
+}
+
+.btn-outline-dark{
+    
+}
