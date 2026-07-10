@@ -88,6 +88,42 @@
     border-color: #fff; 
 }
 
-.btn-outline-dark{
-    
+.go-text{
+    display: none;
+}
+
+.project .text{
+    padding-top: 10rem !important;
+}
+
+.ftco-footer .ftco-footer-widget h2{
+    margin-bottom: 20px;
+}
+
+.ftco-footer-social li{
+    margin: 0 30px 0 0;
+}
+
+.ftco-footer{
+    padding: 3em 0;
+}
+
+a{
+    color: #152942;
+}
+
+.blog-entry .text .heading a:hover, .blog-entry .text .heading a:focus, .blog-entry .text .heading a:active{
+    color: #152942;
+}
+
+a:hover, a:focus{
+    color: #152942;
+}
+
+.list-unstyled li{
+    margin-bottom: 6px;
+}
+
+.ftco-footer a{
+    color: #fff;
 }
