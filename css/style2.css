@@ -36,7 +36,7 @@
     left: 0;
     right: 0;
     background: #000000;
-    opacity: .5; 
+    opacity: .3; 
 }
 
 .owl-carousel.home-slider .slider-item .slider-text .text:after{
@@ -126,4 +126,8 @@ a:hover, a:focus{
 
 .ftco-footer a{
     color: #fff;
+}
+
+.user-img{
+    display: none;
 }
