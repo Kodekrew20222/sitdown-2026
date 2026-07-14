@@ -131,3 +131,33 @@ a:hover, a:focus{
 .user-img{
     display: none;
 }
+
+.ftco-navbar-light.scrolled .navbar-toggler {
+    border: none;
+    color: #fff !important;
+    border-color: #fff !important;
+    cursor: pointer;
+    padding-right: 0;
+    text-transform: uppercase;
+    font-size: 16px;
+    letter-spacing: .1em;
+}
+
+.hfg{
+    height: 500px !important;
+}
+
+@media (max-width: 768px){
+    .le-center{
+        text-align: center;
+    }
+    .simb-no1 {
+        right: 145px;
+    }
+    .form-card {
+        padding: 50px 20px !important;
+    }
+    .hfg{
+        height: 650px !important;
+    }
+}
