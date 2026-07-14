@@ -100,9 +100,6 @@
     margin-bottom: 20px;
 }
 
-.ftco-footer-social li{
-    margin: 0 30px 0 0;
-}
 
 .ftco-footer{
     padding: 3em 0;
@@ -145,6 +142,12 @@ a:hover, a:focus{
 
 .hfg{
     height: 500px !important;
+}
+
+.spc-bw{
+    justify-content: space-between;
+    display: flex;
+    width: 16rem;
 }
 
 @media (max-width: 768px){
