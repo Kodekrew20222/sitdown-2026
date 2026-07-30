@@ -77,6 +77,55 @@
     padding: 0 4rem;
 }
 
+/* ==========================================================================
+   FIX 1: Touch Swipe & Drag Support on Mobile
+   ========================================================================== */
+.owl-carousel.home-slider {
+    touch-action: pan-y; /* Allows vertical scrolling while swiping horizontally */
+}
+/* 1. Force vertical browser panning on all carousel wrappers */
+.owl-carousel.home-slider,
+.owl-carousel.home-slider .owl-stage-outer,
+.owl-carousel.home-slider .owl-stage,
+.owl-carousel.home-slider .owl-item,
+.owl-carousel.home-slider .slider-item {
+    touch-action: pan-y !important;
+}
+
+/* 2. Prevent the overlay from blocking touch/scroll gestures */
+.owl-carousel.home-slider .slider-item .overlay {
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   FIX 2: Stacked Fade Animation Rules (Fixes Side-by-Side Overlay Glitch)
+   ========================================================================== */
+.owl-carousel .animated {
+    animation-duration: 1000ms;
+    animation-fill-mode: both;
+}
+
+.owl-carousel .owl-animated-in {
+    z-index: 0;
+}
+
+.owl-carousel .owl-animated-out {
+    z-index: 1;
+}
+
+.owl-carousel .fadeOut {
+    animation-name: fadeOut;
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
 .ftco-services{
     padding-bottom: 2em;
 }
@@ -194,5 +243,17 @@ a:hover, a:focus{
     }
     .ps-sm-3{
         padding-left: 10px;
+    }
+    .log-img {
+        width: 12rem;
+    }
+    .owl-carousel.home-slider .slider-item .slider-text p{
+        padding: 0;
+    }
+    .owl-carousel.home-slider .slider-item .slider-text h1{
+        font-size: 20px;
+    }
+    .ftco-navbar-light{
+        background-color: #152942 !important;
     }
 }
