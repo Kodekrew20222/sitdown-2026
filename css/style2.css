@@ -172,6 +172,10 @@ a:hover, a:focus{
   cursor: default;      
 }
 
+.log-img{
+    width: 15rem;
+}
+
 @media (max-width: 768px){
     .le-center{
         text-align: center;
@@ -184,5 +188,11 @@ a:hover, a:focus{
     }
     .hfg{
         height: 650px !important;
+    }
+    .ptrs {
+        margin-left: 0px;
+    }
+    .ps-sm-3{
+        padding-left: 10px;
     }
 }
