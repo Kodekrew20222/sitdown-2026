@@ -8180,13 +8180,16 @@ textarea.form-control {
   text-transform: uppercase;
   letter-spacing: 2px;
   /* color: #b3b3b3;  */
-  font-size: 30px;
+  font-size: 24px;
   font-weight: 500;
   color: #001B4F;
 }
+.ptrs{
+  margin-left: 75px;
+}
 
 .heading-section h2 {
-  font-size: 34px;
+  font-size: 18px;
   font-weight: 500; }
   @media (max-width: 767.98px) {
     .heading-section h2 {

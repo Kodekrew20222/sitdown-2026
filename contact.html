@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="css/aos.css">
 
   <link rel="stylesheet" href="css/ionicons.min.css">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
   <link rel="stylesheet" href="css/bootstrap-datepicker.css">
   <link rel="stylesheet" href="css/jquery.timepicker.css">
@@ -52,6 +54,9 @@
           <li class="nav-item"><a href="./services.html" class="nav-link">Services</a></li>
           <li class="nav-item d-none"><a href="./innovation.html" class="nav-link"> Innovations</a></li>
           <li class="nav-item active"><a href="contact.html" class="nav-link">Contact</a></li>
+          <a href="./files/Sitdown Company Deck (2).pdf" download class="brochure-btn">
+            <span><i class="fas fa-file-pdf"></i> Brochure</span>
+          </a>
         </ul>
       </div>
     </div>
@@ -109,7 +114,7 @@
 
             <p>
               anirudh@sitdown.in <br>
-              ceo@sitdown.in
+              divesh@sitdown.in
             </p>
 
           </div>
@@ -179,81 +184,84 @@
 
             </div>
 
-            <form>
+            <form id="contactForm">
 
-              <div class="row g-4">
+    <div class="row g-4">
 
-                <div class="col-md-6">
+        <div class="col-md-6">
+            <input
+                type="text"
+                class="form-control mb-4"
+                name="name"
+                placeholder="Full Name"
+                required>
+        </div>
 
-                  <input type="text" class="form-control mb-4" placeholder="Full Name" required>
+        <div class="col-md-6">
+            <input
+                type="email"
+                class="form-control mb-4"
+                name="email"
+                placeholder="Email Address"
+                required>
+        </div>
 
-                </div>
+        <div class="col-md-6">
+            <input
+                type="tel"
+                class="form-control mb-4"
+                name="mobile"
+                placeholder="Mobile Number"
+                required>
+        </div>
 
-                <div class="col-md-6">
+        <div class="col-md-6">
+            <select
+                name="service"
+                class="form-select mb-4 w-100"
+                required>
 
-                  <input type="email" class="form-control mb-4" placeholder="Email Address" required>
+                <option selected disabled>
+                    Interested Service
+                </option>
 
-                </div>
+                <option>MOTION GRAPHICS DESIGNING</option>
+                <option>CONTENT STRATEGY & MARKETING</option>
+                <option>BRAND IDENTITY</option>
+                <option>EVENTS MANAGEMENT</option>
+                <option>FILM MAKING</option>
+                <option>CURATION & COLLABORATION</option>
+                <option>DIGITAL MARKETING & SOCIAL MEDIA</option>
+                <option>WEB & APP DEVELOPMENT</option>
+                <option>PUBLIC RELATIONS</option>
+                <option>INFLUENCER MARKETING</option>
+                <option>VIRTUAL REALITY</option>
+                <option>PRINT & OUTDOOR</option>
 
-                <div class="col-md-6">
+            </select>
+        </div>
 
-                  <input type="tel" class="form-control mb-4" placeholder="Mobile Number" required>
+        <div class="col-12">
+            <textarea
+                class="form-control mb-4"
+                name="message"
+                placeholder="Message"
+                required></textarea>
+        </div>
 
-                </div>
+        <div class="col-12 text-center">
 
-                <div class="col-md-6">
+            <button type="submit" class="btn btn-contact mt-3">
 
-                  <select id="field" class="form-select mb-4" style="width: 100%;" required>
+                Send Message
 
-                    <option selected disabled>
-                      Interested Service
-                    </option>
+            </button>
 
-                    <option>MOTION GRAPHICS DESIGNING</option>
+        </div>
 
-                    <option>CONTENT STRATEGY & MARKETING</option>
+    </div>
 
-                    <option>BRAND IDENTITY</option>
-
-                    <option>EVENTS MANAGEMENT</option>
-
-                    <option>FILM Making</option>
-
-                    <option>CURATION & COLLABORATION</option>
-
-                    <option>DIGITAL MARKETING & SOCIAL MEDIA</option>
-
-                    <option>WEB & APP DEVELOPMENT</option>
-
-                    <option>PUBLIC RELATIONS</option>
-
-                    <option>INFLUENCER MARKETING</option>
-
-                    <option>VIRTUAL REALITY</option>
-
-                    <option>PRINT & OUTDOOR</option>
-
-                  </select>
-
-                </div>
-
-                <div class="col-12">
-
-                  <textarea id="message" class="form-control mb-4" placeholder="Message" required></textarea>
-
-                </div>
-
-                <div class="col-12 text-center">
-
-                  <button class="btn btn-contact mt-3">
-                    Send Message
-                  </button>
-
-                </div>
-
-              </div>
-
-            </form>
+</form>
 
           </div>
 
@@ -315,7 +323,7 @@
                 <li><a href="#" class="m-0"><span class="icon icon-phone"></span><span class="text">+91 9818478974,
                       +91 9654951432</span></a></li>
                 <li><a href="#"><span class="icon icon-envelope"></span><span class="text">anirudh@sitdown.in,
-                      ceo@sitdown.in</span></a></li>
+                      divesh@sitdown.in</span></a></li>
               </ul>
             </div>
           </div>
@@ -358,32 +366,7 @@
 
   <script src="js/google-map.js"></script>
   <script src="js/main.js"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      const contactForm = document.getElementById("contactForm");
-
-      contactForm.addEventListener("submit", function (e) {
-        e.preventDefault(); // Prevents page reload
-
-        // Grab values
-        const name = document.getElementById("name").value;
-
-        // Simple success state for UX
-        const btn = document.querySelector(".submit-btn");
-        const originalText = btn.innerHTML;
-
-        btn.innerHTML = "SENT SUCCESSFULLY";
-        btn.style.backgroundColor = "#4caf50"; // Green success color
-
-        // Reset form and button after 3 seconds
-        setTimeout(() => {
-          contactForm.reset();
-          btn.innerHTML = originalText;
-          btn.style.backgroundColor = "#222222";
-        }, 3000);
-      });
-    });
-  </script>
+  <script src="./js/contact.js"></script>
 
 </body>
 

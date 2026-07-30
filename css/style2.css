@@ -150,6 +150,28 @@ a:hover, a:focus{
     width: 16rem;
 }
 
+.brochure-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    padding: 0.9rem 15px;
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+.brochure-btn span{
+  font-size: 14px;
+}
+.brochure-btn:hover{
+  color: #fff;
+}
+
+.disabled-link {
+  pointer-events: none; 
+  cursor: default;      
+}
+
 @media (max-width: 768px){
     .le-center{
         text-align: center;
